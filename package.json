@@ -58,7 +58,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@lhci/cli": "^0.15.1",
+    "@lhci/cli": "^0.16.1",
     "@tailwindcss/vite": "^4.2.1",
     "@types/luxon": "^3.7.1",
     "@types/node": "^25.5.0",
