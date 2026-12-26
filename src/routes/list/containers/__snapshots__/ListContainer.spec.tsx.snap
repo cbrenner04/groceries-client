@@ -177,7 +177,7 @@ exports[`ListContainer > Category Filtering > renders filtered items without cat
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -306,7 +306,7 @@ exports[`ListContainer > Category Filtering > renders filtered items without cat
                 </div>
               </div>
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -628,7 +628,7 @@ exports[`ListContainer > Category Filtering > renders items with category bucket
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -782,7 +782,7 @@ exports[`ListContainer > Category Filtering > renders items with category bucket
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -911,7 +911,7 @@ exports[`ListContainer > Category Filtering > renders items with category bucket
                 </div>
               </div>
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -1074,7 +1074,7 @@ exports[`ListContainer > Category Filtering > renders items with category bucket
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -1248,7 +1248,7 @@ exports[`ListContainer > Category Filtering > renders items with category bucket
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:opacity-60 tw:[&_p]:line-through tw:[&_span]:line-through tw:[&_li]:line-through tw:flex tw:items-center tw:gap-3"
@@ -1562,7 +1562,7 @@ exports[`ListContainer > Delete Operations > renders confirmation modal when del
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -1716,7 +1716,7 @@ exports[`ListContainer > Delete Operations > renders confirmation modal when del
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -1845,7 +1845,7 @@ exports[`ListContainer > Delete Operations > renders confirmation modal when del
                 </div>
               </div>
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -2008,7 +2008,7 @@ exports[`ListContainer > Delete Operations > renders confirmation modal when del
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -2182,7 +2182,7 @@ exports[`ListContainer > Delete Operations > renders confirmation modal when del
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:opacity-60 tw:[&_p]:line-through tw:[&_span]:line-through tw:[&_li]:line-through tw:flex tw:items-center tw:gap-3"
@@ -2542,7 +2542,7 @@ exports[`ListContainer > Item Rendering > does not render complete items when no
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -2696,7 +2696,7 @@ exports[`ListContainer > Item Rendering > does not render complete items when no
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -2825,7 +2825,7 @@ exports[`ListContainer > Item Rendering > does not render complete items when no
                 </div>
               </div>
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -2988,7 +2988,7 @@ exports[`ListContainer > Item Rendering > does not render complete items when no
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -3335,7 +3335,7 @@ exports[`ListContainer > Item Rendering > does not render incomplete items when 
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:opacity-60 tw:[&_p]:line-through tw:[&_span]:line-through tw:[&_li]:line-through tw:flex tw:items-center tw:gap-3"
@@ -3605,7 +3605,7 @@ exports[`ListContainer > Permissions > does not render ListForm when user has re
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -3678,7 +3678,7 @@ exports[`ListContainer > Permissions > does not render ListForm when user has re
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -3726,7 +3726,7 @@ exports[`ListContainer > Permissions > does not render ListForm when user has re
                 </div>
               </div>
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -3808,7 +3808,7 @@ exports[`ListContainer > Permissions > does not render ListForm when user has re
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -3901,7 +3901,7 @@ exports[`ListContainer > Permissions > does not render ListForm when user has re
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:opacity-60 tw:[&_p]:line-through tw:[&_span]:line-through tw:[&_li]:line-through tw:flex tw:items-center tw:gap-3"
@@ -4125,7 +4125,7 @@ exports[`ListContainer > Permissions > renders add FAB when user has write permi
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -4279,7 +4279,7 @@ exports[`ListContainer > Permissions > renders add FAB when user has write permi
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -4408,7 +4408,7 @@ exports[`ListContainer > Permissions > renders add FAB when user has write permi
                 </div>
               </div>
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -4571,7 +4571,7 @@ exports[`ListContainer > Permissions > renders add FAB when user has write permi
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:flex tw:items-center tw:gap-3"
@@ -4745,7 +4745,7 @@ exports[`ListContainer > Permissions > renders add FAB when user has write permi
               class="tw:flex tw:flex-col tw:gap-2"
             >
               <div
-                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: 0 0 0 1px rgba(34, 197, 94, 0); transform: none;"
+                style="border-radius: 8px; opacity: 1; background-color: rgba(34, 197, 94, 0); box-shadow: rgba(34, 197, 94, 0) 0px 0px 0px 1px; transform: none;"
               >
                 <div
                   class="tw:bg-[var(--color-surface-raised)] tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)] tw:p-4 tw:shadow-[var(--shadow-sm)] tw:transition-all tw:duration-200 tw:cursor-pointer tw:hover:shadow-[var(--shadow-md)] tw:hover:scale-[1.01] tw:active:shadow-[var(--shadow-sm)] tw:active:scale-[0.99] tw:opacity-60 tw:[&_p]:line-through tw:[&_span]:line-through tw:[&_li]:line-through tw:flex tw:items-center tw:gap-3"
