@@ -121,10 +121,10 @@ const CategoryField: React.FC<ICategoryFieldProps> = (props): React.JSX.Element 
         {isOpen && !props.disabled && filteredCategories.length > 0 && (
           <ul
             id={`categories-${instanceId.current}`}
-            className={`tw:absolute tw:left-0 tw:right-0 tw:top-full tw:mt-1
+            className={`tw:mt-1
               tw:bg-[var(--color-surface-raised)] tw:text-[var(--color-text-primary)]
               tw:border tw:border-[var(--color-border)] tw:rounded-[var(--radius-lg)]
-              tw:shadow-lg tw:max-h-60 tw:overflow-y-auto tw:z-10`}
+              tw:shadow-lg tw:max-h-[min(15rem,30dvh)] tw:overflow-y-auto`}
             role="listbox"
             data-test-id="category-suggestions"
           >
